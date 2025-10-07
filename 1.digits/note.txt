@@ -1,0 +1,16 @@
+Extraction of digits
+
+- count digits
+- reverse a number
+- check palindrome
+- armstrong number
+
+n = 5873
+
+58%10 = 8 will be the remeinder
+234%10 = 4 will be the remeinder
+
+5873/10 = 587.3 but we only need integer part so 
+will be performing integer division
+
+587//10 = 58
